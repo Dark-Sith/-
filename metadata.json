@@ -1,0 +1,6 @@
+{
+  "name": "おえかきキャラクター プロンプトメーカー",
+  "description": "手描きイラストをもとに、Gemini や Nano Banana で魅力的な2Dキャラクター画像を生成するための最適な日本語プロンプトを作成するWebアプリです。子供から大人まで、誰でも簡単にお使いいただけます。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
